@@ -22,3 +22,24 @@ document.addEventListener('click', (event) => {
         menuContent.style.display = 'none';
     }
 });
+
+const themeToggle = document.getElementById('theme-toggle');
+const body = document.body;
+
+// Проверяем сохранённую тему
+if (localStorage.getItem('theme') === 'dark') {
+  body.classList.add('dark-theme');
+  themeToggle.textContent = '☀️';
+} else {
+  body.classList.add('light-theme');
+}
+
+// При клике — переключаем
+themeToggle.addEventListener('click', () => {
+  body.classList.toggle('dark-theme');
+  body.classList.toggle('light-theme');
+
+  const isDark = body.classList.contains('dark-theme');
+  themeToggle.textContent = isDark ? '☀️' : '🌙';
+  localStorage.setItem('theme', isDark ? 'dark' : 'light');
+});

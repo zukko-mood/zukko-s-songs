@@ -1,13 +1,13 @@
 body  {
-    background-color: #022234;
-    color: #b6b6b6;
+    background-color: #031c2c;
+    color: #bfc9d1;
     font-family: Arial, Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 20px;
 }
 
 h1 {
-    color: #048293;
+    color: #00bcd4;
     text-align: center;
 }
 
@@ -27,7 +27,7 @@ p {
 }
 
 .song {
-  background-color: #1a1a1a;
+  background-color: #10141b;
   color: white;
   border-radius: 15px;
   padding: 15px;
@@ -45,17 +45,17 @@ p {
 }
 
 .song h2 {
-  color: lab(39.94% 9.12 -32.43);
+  color: #8b8fff;
   margin-top: 10px;
 }
 
 .song p {
-  color: #bbb;
+  color: #a8b0b8;
   font-size: 16px;
 }
 
 .song button {  
-    background-color: hwb(225 29% 42%);
+    background-color: #007b9e;
     color: rgb(255, 255, 255);
     border: none;
     padding: 10px 40px;
@@ -97,7 +97,7 @@ p {
 }
 #menu-btn:hover {
     background: #00bcd4;
-    color: black;
+    color: #0c0c0c;
     transform: scale(1.1);
 }
 .menu-content {
@@ -105,7 +105,7 @@ p {
     position: absolute;
     right: 0;
     top: 40px;
-    background-color: #1a1a1a;
+    background-color: #10141b;
     border-radius: 10px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.6);
     overflow: hidden;
@@ -122,4 +122,89 @@ p {
 .menu-content a:hover{
     background-color: #00bcd4;
     color: black;
+}
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  .songs-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .song {
+    max-width: 90%;
+    margin: 10px 0;
+    padding: 12px;
+  }
+
+  .song img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .song h2 {
+    font-size: 18px;
+  }
+
+  .song p {
+    font-size: 15px;
+  }
+
+  .song button {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+
+  #menu-btn {
+    font-size: 22px;
+    padding: 6px 10px;
+  }
+
+  #theme-toggle {
+    font-size: 22px;
+    top: 10px;
+    left: 10px;
+  }
+}
+
+#theme-toggle {
+    position: fixed;
+    top: auto;
+    right: auto;
+    background-color: transparent;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1100;
+}
+
+body.light-theme {
+    background-color: #b2bdc8;
+    color: #000;
+}
+body.dark-theme {
+    background-color: #031c2c;
+    color: #ffffff;
+}
+body {
+  transition: background-color 0.6s ease, color 0.6s ease;
+}
+
+* {
+  transition: background-color 0.6s ease, color 0.6s ease, border-color 0.6s ease;
+}
+.theme-transition {
+  transition: all 0.5s ease-in-out;
+  filter: brightness(1.1);
 }
