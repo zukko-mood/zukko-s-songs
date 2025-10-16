@@ -172,9 +172,14 @@ p {
   }
 
   #theme-toggle {
-    font-size: 22px;
-    top: 10px;
-    left: 10px;
+    position: fixed;
+    top: 10px;       /* отступ сверху */
+    right: 10px;     /* отступ справа */
+    background-color: transparent;
+    border: none;
+    font-size: 28px; /* чуть больше, чтобы удобнее нажимать */
+    cursor: pointer;
+    z-index: 2000;   /* чтобы была над всем */
   }
 }
 
